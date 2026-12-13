@@ -1,0 +1,3 @@
+FAIL api-health.spec.ts › staging API responds
+Error: connect ETIMEDOUT 10.0.4.17:443 / ECONNREFUSED
+All 14 tests in shard 2 failed in the same minute. Staging status page reports a load balancer incident.

@@ -1,0 +1,1 @@
+{"description":"Classifies CI test failures (regression, broken-test, flake, infra) with an LLM, structured output, schema validation, and a scored eval harness.","engines":{"node":">=18"},"license":"MIT","name":"ci-failure-classifier","private":true,"scripts":{"classify":"node src/cli.js","eval":"node eval/run-eval.js","test":"node --test"},"type":"module","version":"0.1.0"}

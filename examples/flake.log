@@ -1,0 +1,3 @@
+FAIL gallery.spec.ts › opens image lightbox
+Error: element is not stable — animation in progress
+Passed on retry with no code change. History: failed 3 of last 40 runs, always on the animation assertion.
